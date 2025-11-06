@@ -1,0 +1,13 @@
+[project]
+name = "mcp_app"
+version = "0.1.0"
+description = "A basic MCP app that allows you to chat with a model and use tools to interact with a document."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.51.0",
+    "fastmcp>=2.13.0.2",
+    "mcp[cli]>=1.8.0",
+    "prompt-toolkit>=3.0.51",
+    "python-dotenv>=1.1.0",
+]
